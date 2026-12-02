@@ -12,8 +12,7 @@
 
 ---
 
-# 👁️ SYSTEM PROFILE
-
+# 🌐 System Profile:
 ```python
 class AvnoorVerma:
 
@@ -31,7 +30,7 @@ class AvnoorVerma:
 
 ---
 
-# 🚀 ABOUT ME
+# 💫 About Me:
 
 📊 Exploring how data, technology and strategic thinking lead to better business decisions
 
@@ -43,7 +42,7 @@ class AvnoorVerma:
 
 ---
 
-# 🧪 ANALYTICS PIPELINE
+# 🧪 Analytics Pipeline:
 
 ```mermaid
 flowchart LR
@@ -56,32 +55,25 @@ flowchart LR
 
 ---
 
-# ⚙️ TOOLS & TECHNOLOGIES
+# ⚙️ Tools & Tech: 
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/GOOGLE_ANALYTICS_4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white"/>
-<img src="https://img.shields.io/badge/SEARCH_CONSOLE-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white"/>
+<div align="center"> <img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode,notion,gcp&perline=6"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/AHREFS-FF7A00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SEMRUSH-FF642D?style=for-the-badge&logo=semrush&logoColor=white"/>
-<img src="https://img.shields.io/badge/WORDPRESS-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
-<img src="https://img.shields.io/badge/RANK_MATH-4098F2?style=for-the-badge"/>
+<img src="https://cdn.simpleicons.org/googleanalytics" height="44" alt="googleanalytics"/>    <img src="https://cdn.simpleicons.org/googlesearchconsole" height="44" alt="googlesearchconsole"/>    <img src="https://cdn.simpleicons.org/semrush" height="44" alt="semrush"/>    <img src="https://cdn.simpleicons.org/looker" height="44" alt="looker"/>    <img src="https://cdn.simpleicons.org/googleslides" height="44" alt="googleslides"/>    <img src="https://cdn.simpleicons.org/githubpages/8b949e" height="44" alt="githubpages"/>    <img src="https://cdn.simpleicons.org/claude" height="44" alt="claude"/>    <img src="https://cdn.simpleicons.org/googlegemini" height="44" alt="googlegemini"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&labelColor=217346" alt="EXCEL"/> <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&labelColor=F2C811&logoColor=black" alt="POWER_BI"/> <img src="https://img.shields.io/badge/LOOKER_STUDIO-4285F4?style=for-the-badge&labelColor=4285F4" alt="LOOKER_STUDIO"/> <img src="https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&labelColor=00C4CC" alt="CANVA"/> <img src="https://img.shields.io/badge/CHATGPT-10A37F?style=for-the-badge&labelColor=10A37F" alt="CHATGPT"/> <img src="https://img.shields.io/badge/AHREFS-FF7A00?style=for-the-badge&labelColor=FF7A00" alt="AHREFS"/> <img src="https://img.shields.io/badge/RANK_MATH-4098F2?style=for-the-badge&labelColor=4098F2" alt="RANK_MATH"/>
+
+<br>
 
 </div>
 
 ---
 
-# 📚 CURRENTLY LEARNING
+# 📚 Currently Learning:
 
 ```yaml
 LEARNING:
@@ -96,7 +88,7 @@ Focus: strengthening my analytical and data visualisation capabilities.
 
 ---
 
-# 🎓 PROFESSIONAL LEARNING
+# 🎓 Professional Learning:
 
 ```diff
 + Digital Marketing
@@ -106,7 +98,7 @@ Focus: strengthening my analytical and data visualisation capabilities.
 
 ---
 
-# 🛰️ PROJECT ARCHIVE
+# 🛰️ Project Archive:
 
 | PROJECT | WHAT IT IS |
 |---------|------------|
@@ -116,7 +108,7 @@ Focus: strengthening my analytical and data visualisation capabilities.
 
 ---
 
-# 🌌 BEYOND WORK
+# 🌌 Beyond Work:
 
 ```text
 >> chess & puzzles ............... strategic challenge
@@ -129,7 +121,7 @@ I like having the freedom to learn, create and discover things outside any one f
 
 ---
 
-# 📊 GITHUB TELEMETRY
+# 📊 Github Telemetry:
 
 <div align="center">
 
@@ -150,7 +142,7 @@ I like having the freedom to learn, create and discover things outside any one f
 
 ---
 
-# 📫 CONNECT
+# 📫 Socials:
 
 <div align="center">
 
