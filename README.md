@@ -30,7 +30,7 @@ class AvnoorVerma:
 
 ---
 
-# 💫 Introduction:
+# 💫 About Me:
 
 📊 Exploring how data, technology and strategic thinking lead to better business decisions
 
@@ -70,7 +70,7 @@ flowchart LR
   <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=flat&logo=powerbi&logoColor=white" alt="Power BI"/>
   <img src="https://img.shields.io/badge/LOOKER_STUDIO-4285F4?style=flat" alt="Looker Studio"/>
   <img src="https://img.shields.io/badge/CANVA-00C4CC?style=flat&logo=canva&logoColor=white" alt="Canva"/>
-  <img src="https://img.shields.io/badge/CHATGPT-10A37F?style=flat&logo=openai&logoColor=white" alt="ChatGPT"/>
+  <img src="https://img.shields.io/badge/CHATGPT-pink?style=flat&logo=openai&logoColor=white" alt="ChatGPT"/>
   <img src="https://img.shields.io/badge/AHREFS-FF7A00?style=flat" alt="Ahrefs"/>
   <img src="https://img.shields.io/badge/RANK_MATH-4098F2?style=flat" alt="Rank Math"/>
 </p>
