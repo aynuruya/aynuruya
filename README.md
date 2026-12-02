@@ -20,7 +20,7 @@ class AvnoorVerma:
 
     identity = [
         "SEO Practitioner",
-        "Analytics Learner",
+        "Analytical",
         "AI Enthusiast",
         "Curious Mind",
     ]
@@ -30,7 +30,7 @@ class AvnoorVerma:
 
 ---
 
-# 💫 About Me:
+# 💫 Introduction:
 
 📊 Exploring how data, technology and strategic thinking lead to better business decisions
 
@@ -42,7 +42,7 @@ class AvnoorVerma:
 
 ---
 
-# 🧪 Analytics Pipeline:
+# 🧪 Analytical Framework:
 
 ```mermaid
 flowchart LR
@@ -55,7 +55,7 @@ flowchart LR
 
 ---
 
-# ⚙️ Tools & Tech: 
+# ⚙️ Technology Stack: 
 
 <div align="center"> <img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode,notion,gcp&perline=6"/>
 
@@ -81,7 +81,7 @@ flowchart LR
 
 ---
 
-# 📚 Currently Learning:
+# 📚 Current Exploration:
 
 ```yaml
 LEARNING:
@@ -96,7 +96,7 @@ Focus: strengthening my analytical and data visualisation capabilities.
 
 ---
 
-# 🎓 Professional Learning:
+# 🎓 Credentials & Learning:
 
 ```diff
 + Digital Marketing
@@ -106,7 +106,7 @@ Focus: strengthening my analytical and data visualisation capabilities.
 
 ---
 
-# 🛰️ Project Archive:
+# 🛰️ Research & Projects:
 
 | PROJECT | WHAT IT IS |
 |---------|------------|
@@ -116,7 +116,7 @@ Focus: strengthening my analytical and data visualisation capabilities.
 
 ---
 
-# 🌌 Beyond Work:
+# 🌌 Outside the System:
 
 ```text
 >> chess & puzzles ............... strategic challenge
