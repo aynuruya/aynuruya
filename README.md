@@ -141,6 +141,13 @@ I like having the freedom to learn, create and discover things outside any one f
 
 </div>
 
+</div><br>
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
 ---
 
 # 📫 CONNECT
@@ -164,6 +171,12 @@ Always glad to connect with curious minds across business, analytics, digital st
 </a>
 
 </div>
+
+---
+<div align="center">
+    
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
 
 ---
 
