@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=120&lines=I'M,+AVNOOR+VERMA;BUSINESS+%7C+DATA+ANALYTICS+%7C+AI+%7C+SEO"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&text=AVNOOR%20VERMA&fontSize=42&fontColor=DCEBFF&fontAlignY=38&desc=BUSINESS%20%7C%20DIGITAL%20STRATEGY%20%7C%20ANALYTICS&descAlignY=59&descSize=15&animation=fadeIn&color=0:080D1B,45:111B32,75:24234B,100:111B32" width="100%"/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212749695-0429a338-6d2d-4f8f-8f86-f24d273f0d28.gif" width="550">
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=500&size=15&duration=3500&pause=1200&color=64DDF2&center=true&vCenter=true&repeat=true&width=650&height=35&lines=SEO+%C2%B7+AI+%C2%B7+DATA+%C2%B7+TECHNOLOGY;LEARN.+ANALYSE.+BUILD.+DISCOVER.;CONNECTING+PATTERNS.+CREATING+PERSPECTIVES." alt="Typing SVG"/>
 
-<br>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=aynuruya&label=VISITORS&color=00E5FF&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=aynuruya&label=PROFILE%20OBSERVATIONS&color=26365B&style=flat-square" alt="Profile views"/>
 
-</div>
+<br/>
 
 ---
 
