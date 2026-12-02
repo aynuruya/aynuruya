@@ -139,7 +139,6 @@ I like having the freedom to learn, create and discover things outside any one f
 
 <img src="https://streak-stats.demolab.com/?user=aynuruya&theme=midnight-purple&hide_border=true"/>
 
-</div>
 
 </div><br>
 <!-- Snake Game Repo View -->
