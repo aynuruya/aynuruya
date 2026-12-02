@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=120&lines=HI+THERE%2C+I'M;AVNOOR+VERMA;BUSINESS+%7C+DIGITAL+STRATEGY+%7C+ANALYTICS;SEO+%C2%B7+AI+%C2%B7+DATA"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=120&lines=I'M,+AVNOOR+VERMA;BUSINESS+%7C+DATA+ANALYTICS+%7C+AI+%7C+SEO"/>
 
 <img src="https://user-images.githubusercontent.com/74038190/212749695-0429a338-6d2d-4f8f-8f86-f24d273f0d28.gif" width="550">
 
@@ -65,7 +65,15 @@ flowchart LR
 
 <br>
 
-<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&labelColor=217346" alt="EXCEL"/> <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&labelColor=F2C811&logoColor=black" alt="POWER_BI"/> <img src="https://img.shields.io/badge/LOOKER_STUDIO-4285F4?style=for-the-badge&labelColor=4285F4" alt="LOOKER_STUDIO"/> <img src="https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&labelColor=00C4CC" alt="CANVA"/> <img src="https://img.shields.io/badge/CHATGPT-10A37F?style=for-the-badge&labelColor=10A37F" alt="CHATGPT"/> <img src="https://img.shields.io/badge/AHREFS-FF7A00?style=for-the-badge&labelColor=FF7A00" alt="AHREFS"/> <img src="https://img.shields.io/badge/RANK_MATH-4098F2?style=for-the-badge&labelColor=4098F2" alt="RANK_MATH"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/EXCEL-217346?style=flat&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=flat&logo=powerbi&logoColor=white" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/LOOKER_STUDIO-4285F4?style=flat" alt="Looker Studio"/>
+  <img src="https://img.shields.io/badge/CANVA-00C4CC?style=flat&logo=canva&logoColor=white" alt="Canva"/>
+  <img src="https://img.shields.io/badge/CHATGPT-10A37F?style=flat&logo=openai&logoColor=white" alt="ChatGPT"/>
+  <img src="https://img.shields.io/badge/AHREFS-FF7A00?style=flat" alt="Ahrefs"/>
+  <img src="https://img.shields.io/badge/RANK_MATH-4098F2?style=flat" alt="Rank Math"/>
+</p>
 
 <br>
 
