@@ -19,8 +19,18 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
             dist/github-snake-dark.svg?color_snake=#64DDF2&color_dots=#111A30,#1C2345,#4B4FA3,#999AE6,#64DDF2
+
+      - name: Add theme background
+        run: |
+          python3 - << 'PY'
+          import re
+          p = "dist/github-snake-dark.svg"
+          s = open(p, encoding="utf-8").read()
+          rect = '<rect width="100%" height="100%" rx="14" fill="#070B18"/>'
+          s = re.sub(r"(<svg[^>]*>)", lambda m: m.group(1) + rect, s, count=1)
+          open(p, "w", encoding="utf-8").write(s)
+          PY
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
