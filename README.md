@@ -1,18 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&text=AVNOOR%20VERMA&fontSize=42&fontColor=DCEBFF&fontAlignY=38&desc=BUSINESS%20%7C%20DIGITAL%20STRATEGY%20%7C%20ANALYTICS&descAlignY=59&descSize=15&animation=fadeIn&color=0:080D1B,45:111B32,75:24234B,100:111B32" width="100%"/>
+<img src="assets/banner.svg" alt="Avnoor Verma — Business, Digital Strategy, Analytics" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=500&size=15&duration=3500&pause=1200&color=64DDF2&center=true&vCenter=true&repeat=true&width=650&height=35&lines=SEO+%C2%B7+AI+%C2%B7+DATA+%C2%B7+TECHNOLOGY;LEARN.+ANALYSE.+BUILD.+DISCOVER.;CONNECTING+PATTERNS.+CREATING+PERSPECTIVES." alt="Typing SVG"/>
+<img src="assets/typing.svg" alt="SEO · AI · Data · Technology. Learn. Analyse. Build. Discover." width="800"/>
 
-<br/>
+<img src="assets/moon-phases.svg" alt="Moon phases" width="520"/>
 
-<img src="https://komarev.com/ghpvc/?username=aynuruya&label=PROFILE%20OBSERVATIONS&color=26365B&style=flat-square" alt="Profile views"/>
+</div>
 
-<br/>
+<img src="assets/h-profile.svg" alt="Lunar Profile" width="100%"/>
 
----
-
-# 🌐 System Profile:
 ```python
 class AvnoorVerma:
 
@@ -28,9 +25,7 @@ class AvnoorVerma:
     mission = "Learn. Test. Build. Document."
 ```
 
----
-
-# 💫 About Me:
+<img src="assets/h-about.svg" alt="About Me" width="100%"/>
 
 📊 Exploring how data, technology and strategic thinking lead to better business decisions
 
@@ -40,116 +35,72 @@ class AvnoorVerma:
 
 🧪 I enjoy building practical skills, testing ideas and documenting what I discover along the way
 
----
-
-# 🧪 Analytical Framework:
-
-```mermaid
-flowchart LR
-    A[🔎 Search & Site Data] --> B[📥 GA4 / Search Console / Ahrefs / SEMrush]
-    B --> C[🧹 Clean & Structure]
-    C --> D[📊 Analyze: Excel · SQL]
-    D --> E[📉 Power BI Dashboards]
-    E --> F[💡 Insight → Action]
-```
-
----
-
-# ⚙️ Technology Stack: 
-
-<div align="center"> <img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode,notion,gcp&perline=6"/>
-
-<br>
-
-<img src="https://cdn.simpleicons.org/googleanalytics" height="44" alt="googleanalytics"/>    <img src="https://cdn.simpleicons.org/googlesearchconsole" height="44" alt="googlesearchconsole"/>    <img src="https://cdn.simpleicons.org/semrush" height="44" alt="semrush"/>    <img src="https://cdn.simpleicons.org/looker" height="44" alt="looker"/>    <img src="https://cdn.simpleicons.org/googleslides" height="44" alt="googleslides"/>    <img src="https://cdn.simpleicons.org/githubpages/8b949e" height="44" alt="githubpages"/>    <img src="https://cdn.simpleicons.org/claude" height="44" alt="claude"/>    <img src="https://cdn.simpleicons.org/googlegemini" height="44" alt="googlegemini"/>
-
-<br>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/EXCEL-217346?style=flat&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=flat&logo=powerbi&logoColor=white" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/LOOKER_STUDIO-4285F4?style=flat" alt="Looker Studio"/>
-  <img src="https://img.shields.io/badge/CANVA-00C4CC?style=flat&logo=canva&logoColor=white" alt="Canva"/>
-  <img src="https://img.shields.io/badge/CHATGPT-pink?style=flat&logo=openai&logoColor=white" alt="ChatGPT"/>
-  <img src="https://img.shields.io/badge/AHREFS-FF7A00?style=flat" alt="Ahrefs"/>
-  <img src="https://img.shields.io/badge/RANK_MATH-4098F2?style=flat" alt="Rank Math"/>
-</p>
-
-<br>
-
-</div>
-
----
-
-# 📚 Current Exploration:
-
-```yaml
-LEARNING:
-  - SQL
-  - Power BI
-
-EXPLORING:
-  - Tableau
-```
-
-Focus: strengthening my analytical and data visualisation capabilities.
-
----
-
-# 🎓 Credentials & Learning:
-
-```diff
-+ Digital Marketing
-+ US GAAP vs IFRS and Accounting in the Age of Generative AI (IMA)
-+ EY Audit and Financial Accounting Advisory Services (FAAS) job simulations (Forage)
-```
-
----
-
-# 🛰️ Research & Projects:
-
-| PROJECT | WHAT IT IS |
-|---------|------------|
-| 🌐 Portfolio Site | Personal portfolio hosted on GitHub Pages |
-| 📚 Reading Tracker | Interactive reading tracker built with HTML, CSS and JS |
-| 🧭 Career OS | Repo tracking my analyst learning roadmap |
-
----
-
-# 🌌 Outside the System:
-
-```text
->> chess & puzzles ............... strategic challenge
->> psychology, AI, quantum physics, the night sky ... curiosity
->> DIY, room decor, football, skating ... hands-on
->> music, dance, languages ....... exploring
-```
-
-I like having the freedom to learn, create and discover things outside any one field.
-
----
-
-# 📊 Github Telemetry:
+<img src="assets/h-phases.svg" alt="Analytical Phases" width="100%"/>
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aynuruya&theme=tokyonight"/>
+<img src="assets/pipeline.svg" alt="Pipeline: search and site data, GA4 / Search Console / Ahrefs / SEMrush, clean and structure, analyze in Excel and SQL, Power BI dashboards, insight to action" width="100%"/>
 
-<br>
-
-<img src="https://streak-stats.demolab.com/?user=aynuruya&theme=midnight-purple&hide_border=true"/>
-
-
-</div><br>
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
----
+<img src="assets/h-stack.svg" alt="Technology Stack" width="100%"/>
 
-# 📫 Socials:
+<div align="center">
+
+<img src="assets/stack.svg" alt="Technology stack: Google Analytics, Search Console, Looker Studio, Power BI, Excel, SQL, Ahrefs, SEMrush, Rank Math, WordPress, Git, GitHub, GitHub Pages, VS Code, Google Cloud, HTML CSS JS, Notion, Canva, Google Slides, Claude, Gemini, ChatGPT" width="100%"/>
+
+</div>
+
+<img src="assets/h-orbit.svg" alt="Current Orbit" width="100%"/>
+
+<div align="center">
+
+<img src="assets/orbit.svg" alt="Learning SQL and Power BI, exploring Tableau" width="100%"/>
+
+</div>
+
+<img src="assets/h-credentials.svg" alt="Credentials and Learning" width="100%"/>
+
+<div align="center">
+
+<img src="assets/credentials.svg" alt="Digital Marketing; US GAAP vs IFRS and Accounting in the Age of Generative AI (IMA); EY Audit and Financial Accounting Advisory Services (FAAS) job simulations (Forage)" width="100%"/>
+
+</div>
+
+<img src="assets/h-projects.svg" alt="Research and Projects" width="100%"/>
+
+<div align="center">
+
+<!-- Replace each href with the real repository link of that project -->
+<a href="https://github.com/aynuruya?tab=repositories"><img src="assets/project-1.svg" alt="Portfolio Site — personal portfolio hosted on GitHub Pages" width="32%"/></a>
+<a href="https://github.com/aynuruya?tab=repositories"><img src="assets/project-2.svg" alt="Reading Tracker — interactive reading tracker built with HTML, CSS and JS" width="32%"/></a>
+<a href="https://github.com/aynuruya?tab=repositories"><img src="assets/project-3.svg" alt="Career OS — repo tracking my analyst learning roadmap" width="32%"/></a>
+
+</div>
+
+<img src="assets/h-horizon.svg" alt="Beyond the Horizon" width="100%"/>
+
+<div align="center">
+
+<img src="assets/horizon.svg" alt="Interests: chess and puzzles, psychology, AI, quantum physics, the night sky, DIY, room decor, football, skating, music, dance, languages" width="100%"/>
+
+*I like having the freedom to learn, create and discover things outside any one field.*
+
+</div>
+
+<img src="assets/h-telemetry.svg" alt="GitHub Telemetry" width="100%"/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aynuruya/aynuruya/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aynuruya/aynuruya/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/aynuruya/aynuruya/output/github-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="assets/h-socials.svg" alt="Socials" width="100%"/>
 
 <div align="center">
 
@@ -157,27 +108,12 @@ Always glad to connect with curious minds across business, analytics, digital st
 
 **Reach out! Let's create something impactful.**
 
-<a href="https://www.linkedin.com/in/avnoorvermaa">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<a href="https://www.linkedin.com/in/avnoorvermaa"><img src="assets/social-linkedin.svg" alt="LinkedIn" height="56"/></a>
+<a href="https://github.com/aynuruya"><img src="assets/social-github.svg" alt="GitHub" height="56"/></a>
+<a href="mailto:avnoorvermaa@gmail.com"><img src="assets/social-email.svg" alt="Email" height="56"/></a>
 
-<a href="https://github.com/aynuruya">
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github"/>
-</a>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-<a href="mailto:avnoorvermaa@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=black"/>
-</a>
+<img src="assets/footer.svg" alt="Connecting patterns. Creating perspectives." width="100%"/>
 
 </div>
-
----
-<div align="center">
-    
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-
----
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:000000,25:0D0A24,50:00E5FF,75:8A2BE2,100:FF4FD8"/>
-

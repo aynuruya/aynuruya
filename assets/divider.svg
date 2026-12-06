@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 36" width="1000" height="36" role="img" aria-label="divider"><defs>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#A9D6FF" stop-opacity="0"/><stop offset="1" stop-color="#A9D6FF" stop-opacity=".8"/></linearGradient>
+<linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#A9D6FF" stop-opacity=".8"/><stop offset="1" stop-color="#A9D6FF" stop-opacity="0"/></linearGradient></defs>
+<rect x="40" y="17" width="420" height="2" fill="url(#l)"/><rect x="540" y="17" width="420" height="2" fill="url(#r)"/>
+<circle cx="500" cy="18" r="15" fill="#BFE0FF" opacity=".15"><animate attributeName="r" values="12;19;12" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="18" r="10" fill="#101A2E" stroke="#A9D6FF"/><path d="M500 8 A10 10 0 0 1 500 28 A7.07 10 0 0 0 500 8 Z" fill="#DCEBFF"/>
+<circle cy="18" r="3" fill="#fff"><animate attributeName="cx" values="40;470;40" dur="7s" repeatCount="indefinite"/></circle>
+<circle cy="18" r="3" fill="#fff"><animate attributeName="cx" values="960;530;960" dur="7s" repeatCount="indefinite"/></circle></svg>
