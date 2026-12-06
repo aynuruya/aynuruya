@@ -5,7 +5,8 @@ on:
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -15,24 +16,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - name: Generate snake animation from the contribution graph
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-dark.svg?color_snake=#64DDF2&color_dots=#111A30,#1C2345,#4B4FA3,#999AE6,#64DDF2
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#A9D6FF&color_dots=#161b22,#2A3A5C,#4F6A99,#8FB4E3,#DCEBFF
 
-      - name: Add theme background
-        run: |
-          python3 - << 'PY'
-          import re
-          p = "dist/github-snake-dark.svg"
-          s = open(p, encoding="utf-8").read()
-          rect = '<rect width="100%" height="100%" rx="14" fill="#070B18"/>'
-          s = re.sub(r"(<svg[^>]*>)", lambda m: m.group(1) + rect, s, count=1)
-          open(p, "w", encoding="utf-8").write(s)
-          PY
-
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
