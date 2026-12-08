@@ -99,7 +99,7 @@ def gql(token, query, variables):
     with urllib.request.urlopen(req, timeout=60) as r:
         out = json.load(r)
     if "errors" in out:
-        raise RuntimeError(out["errors"])
+        sys.exit("GitHub API error: " + json.dumps(out["errors"]))
     return out["data"]
 
 
@@ -119,7 +119,8 @@ def fetch(token, login):
     year = created.year
     today = date.today()
     while year <= today.year:
-        frm, to = f"{year}-01-01T00:00:00Z", f"{year}-12-31T23:59:59Z"
+        frm = f"{year}-01-01T00:00:00Z"
+        to = f"{year}-12-31T23:59:59Z" if year < today.year else datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
         cal = gql(token, YEAR_Q, {"login": login, "from": frm, "to": to})["user"]["contributionsCollection"]["contributionCalendar"]
         for w in cal["weeks"]:
             for d in w["contributionDays"]:
