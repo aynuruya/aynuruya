@@ -104,7 +104,7 @@ def gql(token, query, variables):
 
 
 PROFILE_Q = """query($login:String!){ user(login:$login){ name createdAt followers{totalCount}
- repositories(ownerAffiliation:OWNER, isFork:false, first:100, privacy:PUBLIC){ totalCount
+ repositories(ownerAffiliations:OWNER, isFork:false, first:100, privacy:PUBLIC){ totalCount
   nodes{ stargazerCount languages(first:8, orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name } } } } }
  contributionsCollection{ totalCommitContributions totalPullRequestContributions totalIssueContributions totalPullRequestReviewContributions } } }"""
 
