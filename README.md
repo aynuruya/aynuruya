@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Avnoor Verma — Business, Digital Strategy, Analytics" width="100%"/>
+<img src="assets/hero.svg" alt="Avnoor Verma — Business, Digital Strategy, Analytics. SEO practitioner, analytical, AI enthusiast, curious mind." width="100%"/>
 
-<img src="assets/typing.svg" alt="SEO · AI · Data · Technology. Learn. Analyse. Build. Discover." width="800"/>
+<br/>
 
-<img src="assets/moon-phases.svg" alt="Moon phases" width="520"/>
+<img src="https://komarev.com/ghpvc/?username=aynuruya&label=MOONLIT+OBSERVATIONS&color=3A4F73&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
@@ -27,13 +27,11 @@ class AvnoorVerma:
 
 <img src="assets/h-about.svg" alt="About Me" width="100%"/>
 
-📊 Exploring how data, technology and strategic thinking lead to better business decisions
+<div align="center">
 
-🔍 Hands-on SEO practice: website optimisation, keyword research, content improvement and search performance analysis
+<img src="assets/about.svg" alt="About me. Exploring how data, technology and strategic thinking lead to better business decisions. Hands-on SEO practice: website optimisation, keyword research, content improvement and search performance analysis. Wrote an article that reached number one on Google for its target keyword. I enjoy building practical skills, testing ideas and documenting what I discover along the way." width="100%"/>
 
-🏆 Wrote an article that reached **#1 on Google** for its target keyword
-
-🧪 I enjoy building practical skills, testing ideas and documenting what I discover along the way
+</div>
 
 <img src="assets/h-phases.svg" alt="Analytical Phases" width="100%"/>
 
@@ -91,6 +89,11 @@ class AvnoorVerma:
 <img src="assets/h-telemetry.svg" alt="GitHub Telemetry" width="100%"/>
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/aynuruya/aynuruya/output/stats.svg" alt="GitHub stats" width="49%"/>
+<img src="https://raw.githubusercontent.com/aynuruya/aynuruya/output/languages.svg" alt="Top languages" width="49%"/>
+
+<img src="https://raw.githubusercontent.com/aynuruya/aynuruya/output/streak.svg" alt="Contribution streak" width="100%"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aynuruya/aynuruya/output/github-snake-dark.svg" />
