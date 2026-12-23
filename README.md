@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Avnoor Verma — Data Analytics. Data analytics practitioner, AI enthusiast, curious mind." width="100%"/>
+<img src="assets/hero.svg" alt="Avnoor Verma — Data Analytics. Aspiring Data analytics, AI enthusiast, curious mind." width="100%"/>
 
 <br/>
 
@@ -16,9 +16,9 @@ class AvnoorVerma:
     role = "Data analytics: turning data into better business decisions"
 
     identity = [
-        "Data Analytics Practitioner",
+        "Aspiring Data Analytics",
         "Analytical",
-        "AI Enthusiast",
+        "Applied AI Learner",
         "Curious Mind",
     ]
 
