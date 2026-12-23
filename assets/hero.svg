@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Avnoor Verma — Data Analytics</title>
-  <desc id="hero-desc">Data analytics practitioner, AI enthusiast and curious mind. Learn. Test. Build. Document. Learning SQL and Power BI, exploring Tableau.</desc>
+  <desc id="hero-desc">Aspiring Data analytics, AI enthusiast and curious mind. Learn. Test. Build. Document. Learning SQL and Power BI, exploring Tableau.</desc>
   <defs>
     <radialGradient id="hero-bg" cx="72%" cy="38%" r="80%"><stop offset="0" stop-color="#15295C"/><stop offset=".55" stop-color="#0A1330"/><stop offset="1" stop-color="#050913"/></radialGradient>
     <radialGradient id="hero-light-a" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2F5FB5" stop-opacity=".6"/><stop offset="1" stop-color="#2F5FB5" stop-opacity="0"/></radialGradient>
