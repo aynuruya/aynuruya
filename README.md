@@ -61,8 +61,11 @@ class AvnoorVerma:
 
 <div align="center">
 
-<img src="assets/credentials.svg" alt="Data Fundamentals (IBM); Data Analytics job simulation (Forage); EY Audit and Financial Accounting Advisory Services (FAAS) job simulations (Forage); US GAAP vs IFRS and Accounting in the Age of Generative AI (IMA)" width="100%"/>
-
+<a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-1.svg" alt="IBM Data Fundamentals" width="100%"/></a>
+<a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-2.svg" alt="Deloitte Australia: Data Analytics job simulation (Forage)" width="100%"/></a>
+<a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-3.svg" alt="EY Audit and FAAS job simulations (Forage)" width="100%"/></a>
+<a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-4.svg" alt="Strategic Analysis for Management Accountants and CFOs (IMA)" width="100%"/></a>
+<a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-5.svg" alt="US GAAP vs IFRS and Accounting in the Age of Generative AI (IMA)" width="100%"/></a>
 </div>
 
 <img src="assets/h-projects.svg" alt="Research and Projects" width="100%"/>
