@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Avnoor Verma — Data Analytics. Aspiring Data analytics, AI enthusiast, curious mind." width="100%"/>
+<img src="assets/hero.svg" alt="Avnoor Verma — Data Analytics. Aspiring Data Analyst, AI enthusiast, curious mind." width="100%"/>
 
 <br/>
 
