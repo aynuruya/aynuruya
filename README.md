@@ -62,7 +62,7 @@ class AvnoorVerma:
 <div align="center">
 
 <a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-1.svg" alt="IBM Data Fundamentals" width="100%"/></a>
-<a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-2.svg" alt="Deloitte Australia: Data Analytics job simulation (Forage)" width="100%"/></a>
+<a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6b18160d4f1d6bec7680509a_1796741924372_completion_certificate.pdf"><img src="assets/credential-2.svg" alt="Deloitte Australia: Data Analytics job simulation (Forage)" width="100%"/></a>
 <a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-3.svg" alt="EY Audit and FAAS job simulations (Forage)" width="100%"/></a>
 <a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-4.svg" alt="Strategic Analysis for Management Accountants and CFOs (IMA)" width="100%"/></a>
 <a href="PASTE-CERTIFICATE-LINK-HERE"><img src="assets/credential-5.svg" alt="US GAAP vs IFRS and Accounting in the Age of Generative AI (IMA)" width="100%"/></a>
