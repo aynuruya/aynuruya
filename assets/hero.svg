@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">Avnoor Verma — Business, Digital Strategy, Analytics</title>
-  <desc id="hero-desc">SEO practitioner, analytical, AI enthusiast and curious mind. Learn. Test. Build. Document. Learning SQL and Power BI, exploring Tableau, and wrote an article that reached number one on Google.</desc>
+  <title id="hero-title">Avnoor Verma — Data Analytics</title>
+  <desc id="hero-desc">Data analytics practitioner, AI enthusiast and curious mind. Learn. Test. Build. Document. Learning SQL and Power BI, exploring Tableau.</desc>
   <defs>
     <radialGradient id="hero-bg" cx="72%" cy="38%" r="80%"><stop offset="0" stop-color="#15295C"/><stop offset=".55" stop-color="#0A1330"/><stop offset="1" stop-color="#050913"/></radialGradient>
     <radialGradient id="hero-light-a" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2F5FB5" stop-opacity=".6"/><stop offset="1" stop-color="#2F5FB5" stop-opacity="0"/></radialGradient>
@@ -97,7 +97,7 @@
     <g transform="translate(965 232)" class="hero-fade d4">
       <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="70s" repeatCount="indefinite"/><circle cx="190" cy="0" r="3.5" fill="#BFE0FF" filter="url(#hero-glow)"/><circle cx="-134" cy="-134" r="2" fill="#7FA8D9"/></g>
       <g class="hero-mono" font-size="10.5" letter-spacing="1.6" fill="#9FB0C8">
-        <g transform="translate(-118 -152)"><circle r="3" fill="#7FA8D9"/><text x="10" y="4">SEO</text></g>
+        <g transform="translate(-118 -152)"><circle r="3" fill="#7FA8D9"/><text x="10" y="4">SQL</text></g>
         <g transform="translate(150 -96)"><circle r="3" fill="#7FA8D9"/><text x="10" y="4">AI</text></g>
         <g transform="translate(150 110)"><circle r="3" fill="#7FA8D9"/><text x="10" y="4">DATA</text></g>
         <g transform="translate(-158 40)"><circle r="3" fill="#7FA8D9"/><text x="-14" y="4" text-anchor="end">BI</text></g>
@@ -110,7 +110,7 @@
       <circle cx="22" cy="24" r="3.5" fill="#A9D6FF"><animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
       <text class="hero-mono" x="34" y="28" font-size="10.5" letter-spacing="2.6" fill="#9FB0C8">SIGNAL LOG</text>
       <line x1="18" y1="40" x2="232" y2="40" stroke="#7FA8D9" stroke-opacity=".16"/>
-      <g class="hero-rise" style="animation-delay:1.00s"><circle cx="30" cy="68" r="10" fill="#0E1B40" stroke="#3A4F73"/><path d="M30 60 A8 8 0 0 1 30 76 A0.01 8 0 0 1 30 60 Z" fill="#DCEBFF"/><text class="hero-mono" x="52" y="62" font-size="9.5" letter-spacing="2.2" fill="#9FB0C8">LEARNING</text><text class="hero-serif" x="52" y="82" font-size="16" fill="#F4F8FF">SQL · Power BI</text></g><g class="hero-rise" style="animation-delay:1.25s"><circle cx="30" cy="104" r="10" fill="#0E1B40" stroke="#3A4F73"/><path d="M30 96 A8 8 0 0 1 30 112 A5.66 8 0 0 1 30 96 Z" fill="#DCEBFF"/><text class="hero-mono" x="52" y="98" font-size="9.5" letter-spacing="2.2" fill="#9FB0C8">EXPLORING</text><text class="hero-serif" x="52" y="118" font-size="16" fill="#F4F8FF">Tableau</text></g><g class="hero-rise" style="animation-delay:1.50s"><circle cx="30" cy="140" r="10" fill="#0E1B40" stroke="#3A4F73"/><circle cx="30" cy="140" r="8" fill="#DCEBFF"/><text class="hero-mono" x="52" y="134" font-size="9.5" letter-spacing="2.2" fill="#9FB0C8">MILESTONE</text><text class="hero-serif" x="52" y="154" font-size="16" fill="#F4F8FF">#1 on Google</text></g>
+      <g class="hero-rise" style="animation-delay:1.00s"><circle cx="30" cy="68" r="10" fill="#0E1B40" stroke="#3A4F73"/><path d="M30 60 A8 8 0 0 1 30 76 A0.01 8 0 0 1 30 60 Z" fill="#DCEBFF"/><text class="hero-mono" x="52" y="62" font-size="9.5" letter-spacing="2.2" fill="#9FB0C8">LEARNING</text><text class="hero-serif" x="52" y="82" font-size="16" fill="#F4F8FF">SQL · Power BI</text></g><g class="hero-rise" style="animation-delay:1.25s"><circle cx="30" cy="104" r="10" fill="#0E1B40" stroke="#3A4F73"/><path d="M30 96 A8 8 0 0 1 30 112 A5.66 8 0 0 1 30 96 Z" fill="#DCEBFF"/><text class="hero-mono" x="52" y="98" font-size="9.5" letter-spacing="2.2" fill="#9FB0C8">EXPLORING</text><text class="hero-serif" x="52" y="118" font-size="16" fill="#F4F8FF">Tableau</text></g><g class="hero-rise" style="animation-delay:1.50s"><circle cx="30" cy="140" r="10" fill="#0E1B40" stroke="#3A4F73"/><circle cx="30" cy="140" r="8" fill="#DCEBFF"/><text class="hero-mono" x="52" y="134" font-size="9.5" letter-spacing="2.2" fill="#9FB0C8">FOCUS</text><text class="hero-serif" x="52" y="154" font-size="16" fill="#F4F8FF">Data Analytics</text></g>
     </g></g>
 
     <!-- Signal path drawing itself through the composition -->
@@ -128,7 +128,7 @@
     <!-- Eyebrow -->
     <g class="hero-rise d2">
       <line x1="72" y1="136" x2="104" y2="136" stroke="#7FA8D9"/>
-      <text class="hero-mono" x="116" y="140" font-size="12.5" letter-spacing="3.4" fill="#A9D6FF">BUSINESS · DIGITAL STRATEGY · ANALYTICS</text>
+      <text class="hero-mono" x="116" y="140" font-size="12.5" letter-spacing="3.4" fill="#A9D6FF">DATA ANALYTICS · BUSINESS · INSIGHTS</text>
     </g>
 
     <!-- Name -->
@@ -143,14 +143,14 @@
     <path class="hero-draw" d="M72 348 C 170 342, 300 354, 470 346" fill="none" stroke="url(#hero-rule)" stroke-width="2" stroke-linecap="round" filter="url(#hero-glow)"/>
 
     <!-- Positioning -->
-    <text class="hero-mono hero-rise d5" x="72" y="386" font-size="13" letter-spacing="2.6" fill="#F4F8FF">SEO PRACTITIONER  ·  ANALYTICAL  ·  AI ENTHUSIAST  ·  CURIOUS MIND</text>
+    <text class="hero-mono hero-rise d5" x="72" y="386" font-size="13" letter-spacing="2.6" fill="#F4F8FF">DATA ANALYTICS PRACTITIONER  ·  AI ENTHUSIAST  ·  CURIOUS MIND</text>
     <text class="hero-serif hero-rise d6" x="72" y="420" font-size="19" font-style="italic" fill="#9FB0C8">Learn. Test. Build. Document.</text>
 
     <!-- Meta strip -->
     <g class="hero-fade d6">
       <line x1="72" y1="446" x2="1128" y2="446" stroke="#7FA8D9" stroke-opacity=".16"/>
-      <text class="hero-mono" x="72" y="466" font-size="10.5" letter-spacing="2" fill="#9FB0C8">DIGITAL MARKETING · US GAAP VS IFRS (IMA) · EY FAAS JOB SIMULATION (FORAGE)</text>
-      <text class="hero-mono" x="1128" y="466" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#BFE0FF">SEO · AI · DATA · TECHNOLOGY</text>
+      <text class="hero-mono" x="72" y="466" font-size="10.5" letter-spacing="2" fill="#9FB0C8">IBM DATA FUNDAMENTALS · FORAGE DATA ANALYTICS · EY FAAS · US GAAP VS IFRS</text>
+      <text class="hero-mono" x="1128" y="466" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#BFE0FF">DATA · ANALYTICS · AI · TECHNOLOGY</text>
     </g>
 
     <rect x=".5" y=".5" width="1199" height="479" rx="19.5" fill="none" stroke="#7FA8D9" stroke-opacity=".2"/>

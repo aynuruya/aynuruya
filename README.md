@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Avnoor Verma — Business, Digital Strategy, Analytics. SEO practitioner, analytical, AI enthusiast, curious mind." width="100%"/>
+<img src="assets/hero.svg" alt="Avnoor Verma — Data Analytics. Data analytics practitioner, AI enthusiast, curious mind." width="100%"/>
 
 <br/>
 
@@ -13,10 +13,10 @@
 ```python
 class AvnoorVerma:
 
-    role = "Exploring business, digital strategy & analytics"
+    role = "Data analytics: turning data into better business decisions"
 
     identity = [
-        "SEO Practitioner",
+        "Data Analytics Practitioner",
         "Analytical",
         "AI Enthusiast",
         "Curious Mind",
@@ -29,7 +29,7 @@ class AvnoorVerma:
 
 <div align="center">
 
-<img src="assets/about.svg" alt="About me. Exploring how data, technology and strategic thinking lead to better business decisions. Hands-on SEO practice: website optimisation, keyword research, content improvement and search performance analysis. Wrote an article that reached number one on Google for its target keyword. I enjoy building practical skills, testing ideas and documenting what I discover along the way." width="100%"/>
+<img src="assets/about.svg" alt="About me. Exploring how data, technology and strategic thinking lead to better business decisions. Building hands-on analytics skills across Excel, SQL and Power BI, from cleaning and structuring data to dashboards and insights. Wrote an article that reached number one on Google for its target keyword. I enjoy building practical skills, testing ideas and documenting what I discover along the way." width="100%"/>
 
 </div>
 
@@ -37,7 +37,7 @@ class AvnoorVerma:
 
 <div align="center">
 
-<img src="assets/pipeline.svg" alt="Pipeline: search and site data, GA4 / Search Console / Ahrefs / SEMrush, clean and structure, analyze in Excel and SQL, Power BI dashboards, insight to action" width="100%"/>
+<img src="assets/pipeline.svg" alt="Pipeline: collect data sources, extract with GA4, SQL and CSV, clean and structure, analyze in Excel and SQL, visualize in Power BI, insight to action" width="100%"/>
 
 </div>
 
@@ -45,7 +45,7 @@ class AvnoorVerma:
 
 <div align="center">
 
-<img src="assets/stack.svg" alt="Technology stack: Google Analytics, Search Console, Looker Studio, Power BI, Excel, SQL, Ahrefs, SEMrush, Rank Math, WordPress, Git, GitHub, GitHub Pages, VS Code, Google Cloud, HTML CSS JS, Notion, Canva, Google Slides, Claude, Gemini, ChatGPT" width="100%"/>
+<img src="assets/stack.svg" alt="Technology stack: Google Analytics, Looker Studio, Power BI, Excel, SQL, Git, GitHub, GitHub Pages, VS Code, Google Cloud, HTML CSS JS, Notion, Canva, Google Slides, Claude, Gemini, ChatGPT" width="100%"/>
 
 </div>
 
@@ -61,7 +61,7 @@ class AvnoorVerma:
 
 <div align="center">
 
-<img src="assets/credentials.svg" alt="Digital Marketing; US GAAP vs IFRS and Accounting in the Age of Generative AI (IMA); EY Audit and Financial Accounting Advisory Services (FAAS) job simulations (Forage)" width="100%"/>
+<img src="assets/credentials.svg" alt="Data Fundamentals (IBM); Data Analytics job simulation (Forage); EY Audit and Financial Accounting Advisory Services (FAAS) job simulations (Forage); US GAAP vs IFRS and Accounting in the Age of Generative AI (IMA)" width="100%"/>
 
 </div>
 
@@ -80,7 +80,7 @@ class AvnoorVerma:
 
 <div align="center">
 
-<img src="assets/horizon.svg" alt="Interests: chess and puzzles, psychology, AI, quantum physics, the night sky, DIY, room decor, football, skating, music, dance, languages" width="100%"/>
+<img src="assets/horizon.svg" alt="Beyond the horizon. Strategy and mind: chess and puzzles, psychology. Curiosity: AI, quantum physics, the night sky. Creative: music, dance, languages." width="100%"/>
 
 *I like having the freedom to learn, create and discover things outside any one field.*
 
