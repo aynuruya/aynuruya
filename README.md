@@ -16,7 +16,7 @@ class AvnoorVerma:
     role = "Data analytics: turning data into better business decisions"
 
     identity = [
-        "Aspiring Data Analytics",
+        "Aspiring Data Analyst",
         "Analytical",
         "Applied AI Learner",
         "Curious Mind",
